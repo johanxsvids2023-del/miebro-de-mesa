@@ -1,0 +1,1 @@
+Abre index.html con doble clic. Imágenes incluidas como SVG. No necesita internet.
